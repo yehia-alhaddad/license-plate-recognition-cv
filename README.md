@@ -1,10 +1,12 @@
-# License Plate Recognition System
+# License Plate Recognition System (Computer Vision)
 
-A computer vision pipeline designed to recognize Malaysian license plates using OpenCV and Tesseract OCR without relying on heavy deep-learning frameworks.
+Computer vision and OCR system for detecting and reading vehicle license plates, developed for the Image Processing & Pattern Recognition module (Group E).
 
-## Features
-* Image preprocessing using CLAHE, Grayscale conversion, and Sobel edge detection.
-* Structural regex matching to correct distorted character extractions.
-* Optimized morphological transformations for clear contour mapping.
+## Contents
+- `run_lpr_system.py` — Main entry point for the LPR pipeline.
+- `license_plate_detector.py` — License plate detection module.
+- `ocr_processor.py` — Optical Character Recognition (OCR) processing.
+- `lpr_gui.py` — Graphical user interface for the LPR system.
 
-*Academic Project - Year 3*
+## Credits
+Developed as a group project (Group E) for the Image Processing & Pattern Recognition module.
