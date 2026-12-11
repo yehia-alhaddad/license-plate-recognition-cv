@@ -1,12 +1,15 @@
-# License Plate Recognition System (Computer Vision)
+# Automatic License Plate Recognition (ALPR)
 
-Computer vision and OCR system for detecting and reading vehicle license plates, developed for the Image Processing & Pattern Recognition module (Group E).
+A computer vision and Optical Character Recognition (OCR) desktop application that detects vehicle license plates and extracts registration numbers.
 
-## Contents
-- `run_lpr_system.py` — Main entry point for the LPR pipeline.
-- `license_plate_detector.py` — License plate detection module.
-- `ocr_processor.py` — Optical Character Recognition (OCR) processing.
-- `lpr_gui.py` — Graphical user interface for the LPR system.
+## Key Features
+- Automated license plate localization (`license_plate_detector.py`)
+- Character segmentation and OCR extraction (`ocr_processor.py`)
+- Interactive desktop GUI (`lpr_gui.py`)
+- Unified pipeline runner (`run_lpr_system.py`)
 
-## Credits
-Developed as a group project (Group E) for the Image Processing & Pattern Recognition module.
+## Tech Stack
+- Python 3, OpenCV, OCR
+
+## Team
+Developed collaboratively by Group E.
